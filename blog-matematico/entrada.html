@@ -6,21 +6,190 @@
     <title id="titulo-pagina">Cargando... - Blog Matemático</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
-            max-width: 700px;
-            margin: 20px auto;
-            padding: 10px;
-            color: #222;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 40px 16px 56px;
+            color: #2a1416;
+            background-color: #8a1c22;
         }
+
         header {
-            border-bottom: 2px solid #1a5276;
-            padding-bottom: 10px;
-            margin-bottom: 20px;
+            margin-bottom: 32px;
         }
+
         .volver {
-            color: #2980b9;
+            display: inline-block;
+            color: #fff4f2;
             text-decoration: none;
             font-weight: bold;
+            padding: 6px 14px;
+            border: 2px solid rgba(255, 244, 242, 0.6);
+            border-radius: 4px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .volver:hover,
+        .volver:focus-visible {
+            background-color: #fff4f2;
+            color: #8a1c22;
+            outline: none;
+        }
+
+        header h1 {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: clamp(34px, 7vw, 58px);
+            font-weight: 700;
+            line-height: 1.05;
+            letter-spacing: -0.02em;
+            color: #fff4f2;
+            margin: 28px 0 14px;
+            /* Misma sombra sólida del título del índice */
+            text-shadow: 4px 4px 0 #4a0d11;
+        }
+
+        header small {
+            display: block;
+            font-size: 15px;
+            color: #ffd9d4;
+        }
+
+        /* Subrayado en forma de recta numérica, igual que en el índice */
+        header::after {
+            content: '';
+            display: block;
+            height: 14px;
+            margin-top: 24px;
+            background:
+                linear-gradient(#fff4f2, #fff4f2) bottom / 100% 3px no-repeat,
+                repeating-linear-gradient(90deg, #fff4f2 0 3px, transparent 3px 28px) bottom / 100% 14px no-repeat;
+        }
+
+        /* Hoja de texto: fondo liso (sin cuadrícula) para leer cómodamente */
+        main {
+            background-color: #fffefb;
+            border-top: 6px solid #b3202a;
+            border-radius: 6px;
+            padding: 40px 64px 48px;
+            font-size: 18px;
+            line-height: 1.7;
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+            overflow-x: auto;
+        }
+
+        main h2,
+        main h3,
+        main h4 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #8a1c22;
+            line-height: 1.25;
+        }
+
+        main h2 {
+            font-size: 30px;
+            margin: 44px 0 16px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #b3202a;
+        }
+
+        main h3 {
+            font-size: 23px;
+            margin: 32px 0 12px;
+        }
+
+        main h4 {
+            font-size: 19px;
+            margin: 24px 0 8px;
+        }
+
+        main > :first-child {
+            margin-top: 0;
+        }
+
+        main p {
+            margin: 0 0 1.1em;
+        }
+
+        main strong {
+            color: #2a1416;
+        }
+
+        main ul,
+        main ol {
+            margin: 0 0 1.1em;
+            padding-left: 1.6em;
+        }
+
+        main li {
+            margin-bottom: 0.4em;
+        }
+
+        main hr {
+            border: 0;
+            border-top: 1px solid #e3c7c5;
+            margin: 28px 0;
+        }
+
+        main a {
+            color: #8a1c22;
+            text-decoration: underline;
+        }
+
+        main a:hover {
+            color: #b3202a;
+        }
+
+        main blockquote {
+            margin: 0 0 1.1em;
+            padding: 10px 18px;
+            background-color: #fbe3e1;
+            border-left: 4px solid #b3202a;
+            border-radius: 0 4px 4px 0;
+        }
+
+        main code {
+            background-color: #fbe3e1;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 0.95em;
+        }
+
+        main img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        main table {
+            max-width: 100%;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 24px 10px 40px;
+            }
+
+            header h1 {
+                text-shadow: 3px 3px 0 #4a0d11;
+            }
+
+            main {
+                padding: 26px 20px 32px;
+                font-size: 17px;
+            }
+
+            main h2 {
+                font-size: 26px;
+            }
+
+            main h3 {
+                font-size: 21px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                transition: none !important;
+            }
         }
     </style>
 </head>

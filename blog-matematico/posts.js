@@ -48,4 +48,18 @@ const publicaciones = [
     fecha: "2026-10-29",
     resumen: "Explicación de ecuaciones de primer grado"
   },
+  {
+    id: "operaciones-matrices",
+    titulo: "Cómo resolver operaciones con matrices",
+    archivo: "entradas/operaciones_con_matrices.js",
+    fecha: "2026-12-09",
+    resumen: "Suma, resta, multiplicación, transpuesta, Gauss-Jordan, determinante e inversa paso a paso"
+  },
+  {
+    id: "nuevas-funciones-graficador",
+    titulo: "Nuevas funciones del graficador",
+    archivo: "entradas/nuevas_funciones_graficador.js",
+    fecha: "2026-12-09",
+    resumen: "Transformar puntos, determinantes, Gauss-Jordan e inversas, con ejemplos para probar"
+  },
 ];
